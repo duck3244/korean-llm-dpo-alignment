@@ -184,3 +184,7 @@ frontend/dist/
 # OS
 .DS_Store
 Thumbs.db
+
+# 위 Python boilerplate 의 lib/ 패턴이 의도치 않게 매칭하는 경로 복구
+!frontend/src/lib/
+!frontend/src/lib/**
