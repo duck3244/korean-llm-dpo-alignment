@@ -1,0 +1,26 @@
+# Core ML stack (py311_pt 에 이미 설치됨, 명시만)
+torch>=2.7.0
+transformers>=4.56.0
+accelerate>=1.0.0
+bitsandbytes>=0.46.0
+
+# Alignment — TRL v1.0+
+trl>=1.5.0
+peft>=0.13.0
+datasets>=3.0.0
+
+# Evaluation
+sacrebleu>=2.4.0
+rouge-score>=0.1.2
+
+# API
+fastapi>=0.115.0
+uvicorn[standard]>=0.30.0
+pydantic>=2.9.0
+python-multipart>=0.0.12
+sse-starlette>=2.1.0
+
+# Optional acceleration (필요 시 활성화)
+# unsloth>=2026.0
+# liger-kernel>=0.5.0
+# flash-attn>=2.6.0
